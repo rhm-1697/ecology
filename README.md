@@ -49,7 +49,7 @@ Pine marten populations in Scotland declined sharply during the 19th and 20th ce
 | File | Description |
 |------|-------------|
 | `spatial_ecology.R` | Full R script: resistance layer parameterisation, least-cost corridor generation, Betweenness Centrality and dPC analysis |
-| `corridor_analysis_report.pdf` | Full project report with methodology, results, maps, and references |
+| `Corridor_Analysis_Report.pdf` | Full project report with methodology, results, maps, and references |
 
 ---
 
@@ -57,10 +57,14 @@ Pine marten populations in Scotland declined sharply during the 19th and 20th ce
 
 ```r
 library(raster)
+library(rgdal)
+library(rgeos)
 library(gdistance)
 library(igraph)
-library(sf)
-library(tmap)
+library(fitdistrplus)
+library(RColorBrewer)
+library(maptools)
+library(rasterVis)
 ```
 
 ---
@@ -71,7 +75,7 @@ library(tmap)
 - Resistance values — Stringer et al. (2018), *The Feasibility of Reintroducing Pine Martens to the Forest of Dean and Lower Wye Valley*, Gloucestershire Wildlife Trust (values documented in the project report)
 - National park boundaries — Scottish Natural Heritage / NatureScot (publicly available at [spatialdata.gov.scot](https://www.spatialdata.gov.scot))
 
-> **Note:** Input data files are not included in this repository. The Corine Landcover and national park boundary datasets are publicly accessible at the links above. The full methodology and resistance parameterisation are documented in `corridor_analysis_report.pdf`.
+> **Note:** Input data files are not included in this repository. The Corine Landcover and national park boundary datasets are publicly accessible at the links above. The full methodology and resistance parameterisation are documented in `Corridor_Analysis_Report.pdf`.
 
 ---
 
